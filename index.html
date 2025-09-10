@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Five Finished Reflective Essays</title>
+  <style>
+    :root{
+      --bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#60a5fa;--text:#e6eef8;
+      --glass:rgba(255,255,255,0.03);
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:linear-gradient(180deg,#071022 0%,#081226 60%);color:var(--text);min-height:100vh;display:flex;flex-direction:column}
+    header{padding:32px 20px;text-align:center}
+    h1{font-size:clamp(22px,3vw,30px);font-weight:600}
+    p.lead{color:var(--muted);margin-top:6px}
+    main{flex:1;max-width:920px;margin:24px auto;padding:0 18px}
+    .grid{display:grid;gap:18px}
+    .card{background:linear-gradient(180deg,var(--card),rgba(11,18,32,0.85));padding:18px;border-radius:14px;box-shadow:0 6px 20px rgba(2,6,23,0.65);border:1px solid var(--glass);transition:transform .15s ease}
+    .card:hover{transform:translateY(-2px)}
+    .meta{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+    .prompt{font-weight:600;color:var(--accent)}
+    .controls{display:flex;gap:8px}
+    button{background:transparent;color:var(--text);border:1px solid var(--glass);padding:7px 11px;border-radius:8px;cursor:pointer;font-size:14px;transition:background .2s}
+    button:hover{background:rgba(255,255,255,0.06)}
+    button:active{transform:translateY(1px)}
+    pre{white-space:pre-wrap;font-family:inherit;line-height:1.55;color:var(--text);max-height:150px;overflow:hidden;transition:max-height .4s ease}
+    pre.expanded{max-height:2000px}
+    footer{text-align:center;color:var(--muted);padding:26px 12px;font-size:13px}
+    footer a{color:var(--accent);text-decoration:none}
+    footer a:hover{text-decoration:underline}
+    @media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Reflective Essay</h1>
+    <p class="lead">Quick reflection + growth + memory</p>
+  </header>
+
+  <main>
+    <div class="grid">
+
+      <!-- Essay 1 -->
+      <section class="card" id="essay-1">
+        <div class="meta">
+          <div class="prompt">1. "If I Could Turn Back Time..."</div>
+          <div class="controls">
+            <button onclick="toggleCollapse(1)">Expand</button>
+            <button onclick="copyText(1)">Copy</button>
+            <button onclick="downloadText(1)">Download</button>
+          </div>
+        </div>
+        <pre id="text-1">If I could turn back time, the moment I would choose is the phone call I didn’t make to Mum the week before she passed. It wasn’t a dramatic omission; life had been busy, emails and deadlines demanding attention, and I assumed there would always be another chance. In hindsight that assumption feels naive and cruel. That missed call represents not just regret for a missed conversation but a missed invitation to share ordinary things + jokes, a recipe, a worry + the small human details that stitch lives together.If I could change it, I would pick up the phone and stay longer. I would ask about stories I’d never heard, hear her laugh properly, take notes of the way she described a place or a memory. I would say thank you for things I left unsaid. Making that call would not have altered the outcome, but it would have changed what I carry forward: swapping a hollow ache for a warm, imperfect memory of connection.
+
+The lesson I carried is simple and practical. Time is not an inexhaustible resource; relationships require active tending. Since then I schedule regular, sometimes small check-ins with the people I love, and I’m more intentional about making space for conversations rather than letting them slip into the ‘later’ pile. That change has reduced regret and deepened everyday bonds. Regret taught me presence + and presence, I’ve learned, is a better inheritance than perfection.</pre>
+      </section>
+
+      <!-- Essay 2 -->
+      <section class="card" id="essay-2">
+        <div class="meta">
+          <div class="prompt">2. "The Most Unexpected Life Lesson I Learned from [Travel]"</div>
+          <div class="controls">
+            <button onclick="toggleCollapse(2)">Expand</button>
+            <button onclick="copyText(2)">Copy</button>
+            <button onclick="downloadText(2)">Download</button>
+          </div>
+        </div>
+        <pre id="text-2">Travel taught me an unexpected lesson: small discomforts are often the birthplace of growth. I had assumed travel’s value lay in postcards and curated moments of beauty; instead, it was in the hours when plans unraveled + a missed bus, a language barrier, a sudden rainstorm soaking a carefully plotted day. Those moments forced me to improvise and to accept that plans are tools, not shackles.
+
+On a two-day ferry crossing in rough seas, I felt my composure melt into raw vulnerability. At first it was frightening; later I realized it was clarifying. I learned to distinguish between the things I could control and the things I could respond to. That distinction made me less reactive and more resourceful in daily life back home: easier decisions when teams clashed at work, better patience with friends, less fretting over small losses.
+
+The deeper lesson was humility. Travel humbles your assumptions about how the world ‘should’ be and replaces them with curiosity. Once you expect surprises, surprises become invitations. That mindset + expecting to adapt + has quietly improved my problem-solving and made me both kinder and more adventurous. Travel didn’t just broaden my map; it expanded how I respond to the map’s inevitable detours.</pre>
+      </section>
+
+      <!-- Essay 3 -->
+      <section class="card" id="essay-3">
+        <div class="meta">
+          <div class="prompt">3. "What I Wish I Knew Before [Starting a New Job]"</div>
+          <div class="controls">
+            <button onclick="toggleCollapse(3)">Expand</button>
+            <button onclick="copyText(3)">Copy</button>
+            <button onclick="downloadText(3)">Download</button>
+          </div>
+        </div>
+        <pre id="text-3">Starting a new job felt like stepping into a finely choreographed play where everyone else had rehearsed and I had the script on my phone. If I could tell my past self one piece of advice it would be this: the first ninety days are less about proving who you are and more about learning who they are.
+
+In my first week I worked twice as long trying to demonstrate competence. That effort burned me out because I focused on visibility rather than understanding. What I wish I’d known was to spend more time listening: to how the team communicates, the cadence of decision-making, and the unspoken assumptions that guide daily work. A quick rhythm check would have saved me energy and helped me pick better initial wins.
+
+Practically, I would recommend three actions: ask for a single priority from your manager in week one; schedule short one-on-ones with teammates to learn constraints and expectations; and document questions + then summarize what you hear back. These small moves accelerate trust much faster than constant showmanship. Ultimately, the job wasn’t a test of my raw skill so much as a test of adaptability and relational intelligence. If I’d focused on learning first and proving second, my transition would have been easier and far more strategic.</pre>
+      </section>
+
+      <!-- Essay 4 -->
+      <section class="card" id="essay-4">
+        <div class="meta">
+          <div class="prompt">4. "The Power of Small Wins: How [Daily 10-Minute Writing] Changed My Life"</div>
+          <div class="controls">
+            <button onclick="toggleCollapse(4)">Expand</button>
+            <button onclick="copyText(4)">Copy</button>
+            <button onclick="downloadText(4)">Download</button>
+          </div>
+        </div>
+        <pre id="text-4">A tiny habit + ten minutes of writing every morning + changed my life more than any ambitious plan I tried. I started as an experiment to overcome blank-page paralysis: no pressure, just ten uninterrupted minutes of notes, curiosities, or fragments. The constraint removed perfectionism and created momentum.
+
+Within weeks, the steady cadence did three things. First, it sharpened clarity: ideas I’d assumed were vague began to form outlines. Second, it built confidence; small daily completions stack into a sense of capability. Third, it improved creativity: writing regularly acts like a muscle that remembers how to generate new associations.
+
+The habit developed through tiny triggers. I paired writing with boiling the kettle and kept a visible notebook. I guarded the minutes like an appointment and let the timer be my ally. Over a year, ten minutes multiplied into essays, project plans, and rituals of reflection. The lesson is that compound effects matter + not dramatic routines, but tiny, repeatable acts that tilt the future. If you’re overwhelmed, don’t wait for a big block of time. Start with ten focused minutes. Small wins rearrange identity; they quietly make you the person who finishes what they start.</pre>
+      </section>
+
+      <!-- Essay 5 -->
+      <section class="card" id="essay-5">
+        <div class="meta">
+          <div class="prompt">5. "Beyond the Surface: Uncovering the Hidden Meanings in [A Song]"</div>
+          <div class="controls">
+            <button onclick="toggleCollapse(5)">Expand</button>
+            <button onclick="copyText(5)">Copy</button>
+            <button onclick="downloadText(5)">Download</button>
+          </div>
+        </div>
+        <pre id="text-5">There’s a song I return to that, on first listen, feels like a simple breakup ballad. Listen closer and it reveals a layered conversation about identity, memory, and forgiveness. The chorus repeats a line that, on the surface, sounds like yearning. But examined against the verses + which describe ordinary kitchen details and a parent’s way of leaving the light on + the chorus becomes a prayer to be recognized rather than loved.
+
+The hidden meaning emerges from contrast: intimate, domestic imagery set against sweeping melodic lines. That contrast suggests the narrator’s inner life is both ordinary and mythic + a claim that everyday moments are the true stage for our deepest struggles. Musically, a rising piano figure under a quiet verse signals the attempt to hold grief together, while a sudden silence after a loud chorus is less an absence than a space for the listener’s reflection.
+
+Exploring these layers teaches a practical habit for listening to art: slow down, note recurring images, and pay attention to what’s omitted. Often the most telling detail is silence or a repeated domestic object. The reward of this careful listening is empathy + realizing that many songs are not just about events but about the shape of human attention. Push past the first impression and you’ll find that art quietly reframes what you thought you already knew.</pre>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div>Made with care. <a href="https://www.facebook.com/lawal.hussain001">By Hertz*</a></div>
+  </footer>
+
+  <script>
+    function toggleCollapse(n){
+      const pre=document.getElementById('text-'+n);
+      const btn=document.querySelector('#essay-'+n+' .controls button');
+      if(pre.classList.contains('expanded')){
+        pre.classList.remove('expanded');
+        btn.textContent='Expand';
+      }else{
+        pre.classList.add('expanded');
+        btn.textContent='Collapse';
+      }
+    }
+    function copyText(n){
+      const el=document.getElementById('text-'+n);
+      navigator.clipboard.writeText(el.innerText).then(()=>flash('Copied!')).catch(()=>alert('Unable to copy — your browser may block clipboard access.'));
+    }
+    function downloadText(n){
+      const el=document.getElementById('text-'+n);
+      const blob=new Blob([el.innerText],{type:'text/plain;charset=utf-8'});
+      const url=URL.createObjectURL(blob);
+      const a=document.createElement('a');
+      a.href=url;a.download='essay-'+n+'.txt';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+    }
+    function flash(msg){
+      const node=document.createElement('div');
+      node.textContent=msg;
+      Object.assign(node.style,{position:'fixed',right:'18px',bottom:'18px',background:'rgba(6,12,22,0.9)',border:'1px solid rgba(255,255,255,0.06)',padding:'10px 14px',borderRadius:'8px',color:'var(--text)',zIndex:9999,transition:'opacity .3s'});
+      document.body.appendChild(node);
+      setTimeout(()=>node.style.opacity='0',1200);
+      setTimeout(()=>node.remove(),1800);
+    }
+  </script>
+</body>
+</html>
